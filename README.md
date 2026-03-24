@@ -185,13 +185,13 @@ Three models were trained and compared:
 
 > Screenshot: `outputs/plots/roc_curve_comparison.png`
 
-![ROC Curve Comparison](outputs/plots/roc_curve_comparison.png)
+![ROC Curve Comparison](Outputs/plots/roc_curve_comparison.png)
 
 XGBoost achieved the best AUC of 0.7210 — a strong result on real-world financial data consistent with published academic benchmarks on this dataset.
 
 > Screenshot: `outputs/plots/feature_importance.png`
 
-![Feature Importance](outputs/plots/feature_importance.png)
+![Feature Importance](Outputs/plots/feature_importance.png)
 
 `grade` accounts for 71% of XGBoost feature importance — confirming that LendingClub's proprietary grading system already encodes most of the credit risk signal. The marginal contribution of additional features is limited, which suggests alpha in peer-to-peer lending comes from identifying mispriced grades rather than building better default models.
 
@@ -199,7 +199,7 @@ XGBoost achieved the best AUC of 0.7210 — a strong result on real-world financ
 
 > Screenshot: `outputs/plots/confusion_matrices.png`
 
-![Confusion Matrices](outputs/plots/confusion_matrices.png)
+![Confusion Matrices](Outputs/plots/confusion_matrices.png)
 
 XGBoost confusion matrix on 235,183 test loans:
 - True negatives (correctly approved): 121,156
@@ -209,7 +209,7 @@ XGBoost confusion matrix on 235,183 test loans:
 
 > Screenshot: `outputs/plots/threshold_analysis.png`
 
-![Threshold Analysis](outputs/plots/threshold_analysis.png)
+![Threshold Analysis](Outputs/plots/threshold_analysis.png)
 
 **Business Impact Analysis — XGBoost at optimal threshold:**
 
