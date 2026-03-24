@@ -1,0 +1,25 @@
+
+FINAL MODEL RECOMMENDATION
+===========================
+Recommended model: XGBoost
+AUC:               0.7210
+Best F1 threshold: 0.55
+
+Key findings:
+1. Loan grade is the single most important predictor (71% feature importance)
+   — LendingClub's internal grading already captures most credit risk signal
+
+2. XGBoost outperforms Logistic Regression and Random Forest on AUC
+   — but the gap is small (0.72 vs 0.71), suggesting diminishing returns
+   from model complexity on this dataset
+
+3. At the optimal threshold the model catches ~65% of defaults
+   while maintaining reasonable precision
+
+4. Interest rate and FICO score add minimal signal beyond grade
+   — both are highly correlated with grade (multicollinearity)
+
+Business recommendation:
+- Deploy XGBoost at threshold 0.55 for automated loan screening
+- Flag borderline cases (probability 0.35-0.65) for manual review
+- Re-train quarterly as economic conditions shift default rates

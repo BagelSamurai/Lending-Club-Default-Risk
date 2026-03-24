@@ -1,0 +1,7 @@
+metric,value
+Total loans analyzed,"1,175,915"
+Default rate,19.86%
+Model AUC,0.7210
+Defaults caught,"27,018"
+Losses prevented ($),"$258,133,451"
+Net benefit ($),"$35,131,266"
